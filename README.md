@@ -6,4 +6,4 @@ Page statique, sans installation. Les textes qui changent souvent (programme, é
 
 Ce dépôt est destiné à être public. N'y ajouter une photo de groupe qu'avec l'accord de ses membres et du ou de la photographe.
 
-Contact : rockfontaine60@gmail.com
+Contact : contact@rockfontaine.fr
