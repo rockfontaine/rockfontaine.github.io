@@ -36,6 +36,20 @@ const EDITIONS = [
   ]},
 ];
 
+// « Dernières nouvelles » : les posts Facebook recopiés à la main, le plus récent en premier.
+// Le site montre les trois premiers. photo = image 500 × 375 à la racine du site, facultative.
+const NOUVELLES = [
+  { date: "2026-09-05", photo: "nouvelle-2026-09-05.jpg",
+    texte: "Journée porte ouverte !",
+    lien: "https://www.facebook.com/reel/1398900308303992/" },
+  { date: "2026-07-17", photo: "nouvelle-2026-07-17.jpg",
+    texte: "J-1 avant RockFontaine ! Demain, ça va être du lourd ! Une journée pleine de musique, d'énergie et de bons moments vous attend !",
+    lien: "https://www.facebook.com/RockFontaine60/posts/pfbid08k6M9DQqYZPAU2JBGMPaQ6hC8P89hhdMDnHGQcxEdzxCJF3RSss8dC4H8rfTTRgPl" },
+  { date: "2026-07-13", photo: "nouvelle-2026-07-13.jpg",
+    texte: "J-4 ! Merci à l'école primaire de Mortefontaine-en-Thelle de nous prêter ces jeux d'extérieur pour que petits et grands puissent s'amuser entre les groupes !",
+    lien: "https://www.facebook.com/RockFontaine60/posts/pfbid0Vx1xHfEgqsrJC6VgBXqNS4xjtumvd2UsbF5e1tmn7oyaaz7xv5BHx9fYyZBSCduKl" },
+];
+
 // « On parle de nous » : un court extrait par article, le plus récent en premier.
 // lien : adresse de l'article en ligne, à laisser vide s'il n'y en a pas.
 const PRESSE = [

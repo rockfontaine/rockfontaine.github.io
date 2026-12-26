@@ -10,6 +10,9 @@
     $("attente").hidden = true;
     $("passages").innerHTML = FESTIVAL.programme.map(ligne).join("");
   }
+  $("nouvelles").hidden = !NOUVELLES.length;
+  $("posts").innerHTML = NOUVELLES.slice(0, 3).map(p => `<li><a href="${e(p.lien)}">${p.photo ? `<img src="${e(p.photo)}" alt="" width="500" height="375" loading="lazy">` : ""}
+    <span><time datetime="${e(p.date)}">${new Date(p.date + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}</time>${e(p.texte)}</span></a></li>`).join("");
   $("presse").hidden = $("nav-presse").hidden = !PRESSE.length;
   $("articles").innerHTML = PRESSE.map(p => `<figure><blockquote>« ${e(p.extrait)} »</blockquote>
     <figcaption><b>${e(p.media)}</b><cite>${e(p.titre)}</cite><span>${e([p.auteur, p.date].filter(Boolean).join(", "))}</span>${p.lien ? `<a class="bouton" href="${e(p.lien)}">Lire l'article</a>` : ""}</figcaption></figure>`).join("");

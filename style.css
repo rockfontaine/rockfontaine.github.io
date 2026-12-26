@@ -49,6 +49,10 @@ dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,2
 dt{font-size:24px;color:var(--rouge)}dd{margin:0}dd b{display:block;font-size:21px;line-height:1.3;margin-bottom:2px}dd .bouton{margin-top:12px}
 
 .ciel{background:var(--ciel)}
+.posts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.posts a{display:flex;flex-direction:column;height:100%;border-radius:18px;overflow:hidden;background:#fff;color:inherit;text-decoration:none}
+.posts a:hover span{text-decoration:underline;text-underline-offset:3px}.posts img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.posts span{padding:16px 20px 20px;line-height:1.45}.posts time{display:block;margin-bottom:4px;font:400 25px/1.1 "Bebas Neue",Impact,sans-serif;color:var(--bleu)}
 .annee{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px;margin:36px 0 12px}.annee h3{font-size:56px;color:var(--bleu)}.annee p{margin:0}
 .photos{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .photos li{position:relative;flex:calc(var(--r)*100) 1 calc(var(--r)*250px);aspect-ratio:var(--r);border-radius:14px;overflow:hidden;background:var(--nuit)}
@@ -65,6 +69,7 @@ footer{background:var(--ciel);overflow:hidden;padding-top:40px}
 .bas .large{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 56px;align-items:end}
 .bas .fort{overflow-wrap:anywhere}summary{cursor:pointer;padding-block:10px;font-weight:700}details p{font-size:15px}
 @media(max-width:600px){nav{justify-content:start}nav a{font-size:19px}.logo{width:82%;margin-left:0}.affiche .gratuit{top:auto;bottom:-4px;right:0}
+  .posts{grid-template-columns:1fr;gap:12px}.posts a{flex-direction:row}.posts img{width:36%;height:auto;aspect-ratio:auto;flex:none}.posts span{padding:12px 14px;font-size:15px}.posts time{font-size:22px}
   .photos{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}
   .photos li{flex:none;height:300px;max-width:80vw;scroll-snap-align:start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
