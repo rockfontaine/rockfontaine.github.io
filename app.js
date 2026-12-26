@@ -18,6 +18,7 @@
     <figcaption><b>${e(p.media)}</b><cite>${e(p.titre)}</cite><span>${e([p.auteur, p.date].filter(Boolean).join(", "))}</span>${p.lien ? `<a class="bouton" href="${e(p.lien)}">Lire l'article</a>` : ""}</figcaption></figure>`).join("");
 
   $("jouer").href = FESTIVAL.formulaireGroupes;
+  $("benevole").href = FESTIVAL.formulaireBenevoles;
   if (FESTIVAL.siege) $("siege").textContent = ` Siège\u00a0: ${FESTIVAL.siege}.`;
 
   const groupes = EDITIONS.flatMap(d => d.groupes.filter(g => g.photo).map(g => ({ ...g, annee: d.annee })));

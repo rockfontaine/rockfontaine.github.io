@@ -7,6 +7,8 @@ const FESTIVAL = {
   ],
   // Formulaire Google des groupes qui veulent jouer (bouton « Proposer son groupe »).
   formulaireGroupes: "https://docs.google.com/forms/d/e/1FAIpQLSfvBR1ayjo6TR8NWgdezzkbsQ6GPq4YLCEoMzSFJUkhRP2-oQ/viewform",
+  // Formulaire Google des bénévoles (bouton « Devenir bénévole »).
+  formulaireBenevoles: "https://docs.google.com/forms/d/e/1FAIpQLSc0Jbdxt62kcau6JRcRlVBZ_xewZVurrwE-Gi5Ed3rRHqnYtg/viewform",
   // Adresse du siège affichée dans les mentions légales. Rien ne s'affiche tant qu'elle est vide.
   siege: "17 rue Haute, 60570 Mortefontaine-en-Thelle",
 };
