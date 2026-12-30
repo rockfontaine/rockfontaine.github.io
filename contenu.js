@@ -19,22 +19,22 @@ const FESTIVAL = {
 // affiche = image de l'affiche de l'année, à la racine du site.
 const EDITIONS = [
   { annee: 2026, affiche: "affiche-2026.jpg", texte: "Samedi 18 juillet 2026, huit groupes de 15h à la nuit.", groupes: [
-    { heure: "15h00", nom: "Chris", style: "Reprises et compos folk" },
-    { heure: "16h05", nom: "Dolicrâne", style: "Reprises rock 90/2000's" },
-    { heure: "17h10", nom: "Revenge", style: "Cover rock, hard rock" },
-    { heure: "18h15", nom: "Hi Teddy", style: "Reprises rock acoustique et saxo" },
-    { heure: "19h20", nom: "Wind Of Panic", style: "Pop-rock des 70's à aujourd'hui" },
-    { heure: "20h25", nom: "Next", style: "Funk, soul, pop" },
-    { heure: "21h30", nom: "Les Zatypics", style: "Pop rock française et internationale" },
-    { heure: "22h35", nom: "Train Station", style: "Cover rock des 60's aux 80's" },
+    { heure: "15h00", nom: "Chris", style: "Reprises et compos folk", photo: "chris-2026", r: .667, nb: 4 },
+    { heure: "16h05", nom: "Dolicrâne", style: "Reprises rock 90/2000's", photo: "dolicrane-2026", r: 2, nb: 7 },
+    { heure: "17h10", nom: "Revenge", style: "Cover rock, hard rock", photo: "revenge-2026", r: 1.5, nb: 5 },
+    { heure: "18h15", nom: "Hi Teddy", style: "Reprises rock acoustique et saxo", photo: "hi-teddy-2026", r: 1.5, nb: 5 },
+    { heure: "19h20", nom: "Wind Of Panic", style: "Pop-rock des 70's à aujourd'hui", photo: "wind-of-panic-2026", r: 1.5, nb: 3 },
+    { heure: "20h25", nom: "Next", style: "Funk, soul, pop", photo: "next-2026", r: .667, nb: 6 },
+    { heure: "21h30", nom: "Les Zatypics", style: "Pop rock française et internationale", photo: "les-zatypics-2026", r: 1.5, nb: 5 },
+    { heure: "22h35", nom: "Train Station", style: "Cover rock des 60's aux 80's", photo: "train-station-2026", r: 1.5, nb: 7 },
   ]},
   { annee: 2025, affiche: "affiche-2025.jpg", texte: "Samedi 19 juillet 2025, la première, avec six groupes.", groupes: [
-    { heure: "16h00", nom: "Chris", style: "Compos et reprises folk" },
-    { heure: "16h40", nom: "Hi Teddy", style: "Reprises rock acoustique" },
-    { heure: "18h10", nom: "Sweet Decibels", style: "Reprises" },
-    { heure: "19h10", nom: "Mad Khans", style: "Reprises rock 90-2000" },
-    { heure: "20h30", nom: "Polly", style: "Cover Nirvana" },
-    { heure: "22h00", nom: "Train Station", style: "Cover rock 70-80" },
+    { heure: "16h00", nom: "Chris", style: "Compos et reprises folk", photo: "chris-2025", r: 1.5, nb: 4 },
+    { heure: "16h40", nom: "Hi Teddy", style: "Reprises rock acoustique", photo: "hi-teddy-2025", r: 1.5, nb: 4 },
+    { heure: "18h10", nom: "Sweet Decibels", style: "Reprises", photo: "sweet-decibels-2025", r: 1.5, nb: 5 },
+    { heure: "19h10", nom: "Mad Khans", style: "Reprises rock 90-2000", photo: "mad-khans-2025", r: .667, nb: 8 },
+    { heure: "20h30", nom: "Polly", style: "Cover Nirvana", photo: "polly-2025", r: 1.5, nb: 4 },
+    { heure: "22h00", nom: "Train Station", style: "Cover rock 70-80", photo: "train-station-2025", r: 1.5, nb: 8 },
   ]},
 ];
 
