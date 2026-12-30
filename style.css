@@ -115,3 +115,16 @@ body:has(dialog[open]){overflow:hidden}
 @media(min-width:601px){.edition .photos li{flex-basis:calc(var(--r)*165px)}}
 @media(max-width:800px){.acces{grid-template-columns:1fr}}
 @media(max-width:600px){.plan .rue{display:none}.plan text{font-size:49px}.edition{grid-template-columns:1fr;gap:18px}.une{width:min(72%,290px)}}
+
+nav a[aria-current]{background:var(--rouge)}
+.page .large{display:flex;align-items:center;gap:24px 48px;padding-block:28px 24px}.page a{flex:none}.page img{width:clamp(120px,20vw,210px)}
+.page h1{font-size:clamp(42px,8vw,84px);color:var(--bleu)}.page p{margin:8px 0 0}
+.fiche{padding:28px;border-radius:18px;background:var(--ciel);grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:20px 28px;overflow-wrap:anywhere}
+.cartes .bouton{background:var(--rouge);color:#fff}
+.questions{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}.questions dt{margin-bottom:4px;font-size:28px}
+.texte h3{font-size:34px;color:var(--rouge);margin:28px 0 8px}.texte h2:not(:first-child){margin-top:40px}
+.frise{list-style:none;margin:0;padding:0;max-width:860px}.frise li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 32px;padding-block:20px;border-top:2px solid var(--ciel)}
+.frise b{font:400 30px/1.1 "Bebas Neue",Impact,sans-serif;color:var(--bleu)}.frise h3{font-size:30px}.frise p{margin:4px 0 0}
+.etapes{margin:0;padding-left:22px}.etapes li+li{margin-top:10px}
+.liens{display:flex;flex-wrap:wrap;gap:8px 24px}
+@media(max-width:600px){.page .large{align-items:flex-start;flex-direction:column;gap:12px}.frise li{grid-template-columns:1fr}}
