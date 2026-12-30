@@ -60,6 +60,9 @@ dt{font-size:24px;color:var(--rouge)}dd{margin:0}dd b{display:block;font-size:21
 .photos .legende{position:absolute;inset:auto 0 0;margin:0;max-width:none;padding:56px 16px 12px;color:#fff;background:linear-gradient(transparent,rgb(4 20 45/.88))}
 .legende span{color:#a9d8f5}.photos i{flex-basis:100%}
 
+.asso{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:36px 64px;align-items:start}
+.asso ul{margin:20px 0 0;padding-left:20px}.asso li+li{margin-top:10px}
+.asso dl{padding:28px;border-radius:18px;background:var(--ciel);grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:20px 28px}
 .rouge{background:var(--rouge);color:#fff}.rouge :focus-visible{outline-color:#fff}
 .trois{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:36px 48px}
 .trois>div{display:flex;flex-direction:column;align-items:flex-start}.trois h3{font-size:32px;margin-bottom:10px}.trois .bouton{margin-top:auto;background:#fff;color:var(--encre)}
